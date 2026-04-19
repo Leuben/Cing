@@ -1,6 +1,6 @@
 #include<stdio.h>
 #include<stdbool.h>
-//#include<string.h>
+#include<string.h>
 #include<math.h>
 ////
 int main(){
@@ -215,14 +215,84 @@ float x=90;
 //
 //}
 
-float price=10.00;
-bool isStudent=false;
-bool isSenior=true;
+//float price=10.00;
+//bool isStudent=false;
+//bool isSenior=false; 
+//
+//
+////student=$9
+////senior=$8
+////student+senior=$7
+//if(isStudent){
+//	if(isSenior){
+//		printf("You've got a student discount of 10%\n");
+//		printf("You've got a senior discount of 20%\n");
+//		price*=0.7;
+//	}else{
+//		printf("You've got a student discount of 10%\n");
+//		price*=0.9;
+//	}
+//	}else{
+//		if(isSenior){
+//			printf("You've got a senior discount of 20%\n");
+//			price*=0.8;
+//		}
+//	
+//}
+//printf("The price of a ticket is %.2lf",price);
+//
+//char oPerator='\0';
+//double num1=0.0f;
+//double num2=0.0f;
+//double result=0.0f;
+//
+//printf("Enter the first number: ");
+//scanf("%lf",&num1);
+//
+//printf("Enter the operator(+ - * / ): ");
+//scanf(" %c",&oPerator); 
+//
+//printf("Enter the second number: ");
+//scanf("%lf",&num2);
+//
+//switch(oPerator){
+//	case '+':
+//		result=num1+num2;
+//		break;
+//		case '-':
+//			result=num1-num2;
+//			break;
+//			case '*':
+//				result=num1*num2;
+//				break;
+//				case '/':
+//					if(num2==0){
+//						printf("You can't divide by zero!\n");
+//					}else{
+//					
+//				result=num1/num2;
+//				}
+//				break;
+//				default:		
+//				printf("Invalid operator\n");	
+//}
+//printf("result: %.4lf",result);
+//int temp=1200000021;
+//
+//if(temp<=0 || temp >=30){
+//	printf("The temperature is BAD!\n");
+//}else{
+//	printf("The temperature is GOOD\n");
+//}
+//bool isSunny=false;
+//
+//if(!isSunny){
+//	printf("It is cloudy Outside");
+//}else{
+//	printf("It is sunny outside");
+//}
 
-if(isStudent){
-	printf("You get a student discount of 10%\n");
-	price *=0.9;
-}
-printf("The price of a ticket is: $%.2f\n",price);
+
+
 return 0;
 }
