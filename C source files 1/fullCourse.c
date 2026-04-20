@@ -2,9 +2,183 @@
 #include<stdbool.h>
 #include<string.h>
 #include<math.h>
-////
+#include<windows.h>
+#include<stdlib.h>
+#include<time.h>
+int getComputerChoice();
+int getUserChoice();
+void checkWinner(int userChoice, int computerChoice);
 int main(){
-//int age;
+	srand(time(NULL));
+	
+	printf("=========ROCK PAPER SCISSORS========\n");
+		
+	int userChoice=getUserChoice();
+	int computerChoice=getComputerChoice();
+	
+	
+switch(userChoice){
+	case 1: 
+	printf("You chose ROCK!\n");
+	break;
+	case 2: 
+	printf("You chose PAPER!\n");
+	break;
+	case 3: 
+	printf("You chose SCISSORS!\n");
+	break;
+}
+switch(computerChoice){
+	case 1: 
+	printf("Computer chose ROCK!\n");
+	break;
+	case 2: 
+	printf("Computer chose PAPER!\n");
+	break;
+	case 3: 
+	printf("Computer chose SCISSORS!\n");
+	break;
+}
+checkWinner(userChoice, computerChoice);
+	
+	
+	return 0;
+}
+int getComputerChoice(){
+	
+	return (rand() % 3 ) + 1;
+}
+int getUserChoice(){
+	int choice=0;
+	
+	do{
+		printf("Choose an option\n");
+		printf("1. ROCK\n");
+		printf("2. PAPER\n");
+		printf("3. SCISSORS\n");
+		printf("Enter your choice: ");
+		scanf("%d",&choice);
+	}while(choice>3|| choice<1);
+	return choice;
+}
+void checkWinner(int userChoice, int computerChoice){
+	if(userChoice==computerChoice){
+		printf("It's a tie!");
+	}else if((userChoice==1&&computerChoice==3)||
+	(userChoice==2&&computerChoice==1)||
+	(userChoice==3&&computerChoice==2)
+	){
+		printf("You win!");
+	}else{
+		printf("You lose!");
+	}
+}
+//	srand(time(NULL));
+//	
+//	int guess =0;
+//	int tries =0;
+//	int min=10;
+//	int max=100;
+//	int answer=(rand()%(max-min+1))+min;
+//	printf("============NUMBER GUESSING GAME=============\n");
+//	
+//	do{
+//		printf("guess a number between %d - %d: ",min,max);
+//		scanf("%d",&guess);
+//		tries++;
+//		
+//		if(guess<answer){
+//			printf("Too low \n");
+//		}else if(guess>answer){
+//			printf("Too high");
+//		}else{
+//			printf("Correct\n");
+//		}
+//	}while(guess !=answer);
+//	printf("the answer is %d\n",answer);
+//	printf("It took you %d tries", tries);
+//	int min = 50;
+//	int max = 100;
+//	int randomNum1=(rand()%(max-min+1))+min;
+//	int randomNum2=(rand()%(max-min+1))+min;
+//	int randomNum3=(rand()%(max-min+1))+min;
+//	printf("%d  ",randomNum1);
+//	printf("%d  ",randomNum2);
+//	printf("%d ",randomNum3);
+//}
+
+
+//#include<unistd.h>
+
+//int main(){
+	
+//	int rows=0;
+//	int columns=0;
+//	char symbol='\0';
+//	
+//	printf("Enter the number of rows: ");
+//	scanf("%d",&rows);
+//	
+//	printf("Enter the number of columns: ");
+//	scanf("%d",&columns);
+//	
+//	printf("Enter the symbol to use: ");
+//	scanf(" %c",&symbol);
+//	
+//	for(int i=0; i< rows;i++){
+//		for(int i=0; i< columns;i++){
+//		printf("%c",symbol);
+//		}
+//		printf("\n");
+//	}
+//	
+//	
+//}
+
+
+//	for(int i=1; i<=10; i++){
+//		for(int j=1; j<=10; j++){
+//		printf("%3d ",i*j);	
+//	}	
+//	printf("\n");
+//	}
+//}
+	
+//	for(int i=1;i<9;i++){
+//			for(int j=1;j<10; j++){
+//		printf("%d ",j);
+//	}
+//	printf("\n");
+//	}
+//}
+//	for(int i=1; i<=10; i++){
+//		if(i==4){
+//			continue;
+//		}
+//		printf("%d\n",i);
+//	}	
+//}
+////	for(int i=10; i>0; i--){
+//		Sleep(1000);
+//		printf("\n%d\n",i);
+//	}
+//	printf("Happy new year");
+//}
+
+
+
+////
+//void happyBirthday(char name[], int age){
+//	printf("Happy Birthday to you!\n");
+//	printf("Happy Birthday to you! Your name is %s \n",name);
+//	printf("Happy Birthday to you!\n");
+//	printf("Happy Birthday to you! you have %d years old.\n",age);
+//	printf("Happy Birthday to you!\n");
+//	printf("Happy Birthday to you!\n\n\n");
+//
+//}
+//int main(){
+////int age;
 //float gpa;
 //char letter;
 //char fullName[30];
@@ -87,7 +261,7 @@ int main(){
 //printf("I was %s!",adjective3);
 //
 
-float x=90;
+//float x=90;
 
 //x=sqrt(x);
 //x=pow(x,2);
@@ -292,7 +466,126 @@ float x=90;
 //	printf("It is sunny outside");
 //}
 
+//char name[50]="";
+//int age=0;
+//printf("Enter your name: ");
+//fgets(name,sizeof(name),stdin);
+//name[strlen(name)-1]='\0';
+////getchar();
+//
+//printf("Enter your age: ");
+//scanf("%d",&age);
+//
+//happyBirthday(name, age);
+//
+//==========================================
+//double cube(double num){
+//	return num*num*num;
+//}
+//double square(double num){	
+//	return num*num;
+//}
+//=============================================
+//int main(){
+//	double x=cube(2.1);
+//	double y=cube(3);
+//	double z=cube(4);
+//
+//printf("%lf\n",x);
+//printf("%lf\n",y);
+//printf("%lf\n",z);
+//
+//}
+//bool ageCheck(int age){
+//	if(age>=18){
+//		return true;
+//	}	
+//	else{
+//		return false;
+//	}
+//}
+//int main(){
+//	int age=12;
+//	if(ageCheck(age)){
+//		printf("You may sign up");
+//	}
+//	else{
+//		printf("You must be 18+ to sign up");
+//	}
+//}
+//int getMax(int x, int y){
+//	if(x>=y){
+//		return x;
+//	}
+//	else{
+//		return y;
+//	}
+//}
+//int main(){
+//	int max=getMax(4,5);
+//	printf("%d",max);
+//}
+//int add(int x,int y){
+//	int result=x+y;
+//	return result;
+//}
+//int main(){
+//	int result=add(3,4);
+//	
+//	printf("%d",result);
+//	return 0;
+//}
+//FUNCTION PROTOTYPE
+//void hello(char name[], int age){
+//	printf("hello %s\n",name);
+//	printf("You are %d years old\n",age);
+//}
+//int main(){
+//	hello("leuben",20);
+//}
+//bool ageCheck(int age){
+//	return age>=16;
+//}
+//int main(){
+//	while(1==1){
+//		printf("Help! I am stuck in a loop!");		
+//	}
+//int number=0;
+//do{
+//	printf("Enter the number greater than 0: ");
+//	scanf("%d",&number);
+//}while(number<=0);
 
+//char name[50]="";
+//printf("Enter your name: ");
+//fgets(name,sizeof(name),stdin);
+//name[strlen(name)-1]='\0';
+//
+//while(strlen(name)==0){
+//	printf("The name field cannot ne empty! Please Enter your name: ");
+//	fgets(name,sizeof(name),stdin);
+//	name[strlen(name)-1]='\0';
+//}
+//printf("Hello %s",name);
+//bool isRunning=true;
+//char response='\0';
+//
+//while(isRunning){
+//	printf("You are playing a game\n");
+//	printf("Would you like to continue? (Y = yes, N = no): ");
+//	scanf(" %c",&response);
+//	
+//	if(response!='Y'&&response!='y'){
+//		isRunning=false;
+//	}
+//}
+//printf("You exit the game");
 
-return 0;
-}
+//int main(){
+////
+////	for(int i=0; i<10; i++){
+////		printf("%d\n",i);		
+////	}
+////	
+//}
+	//return 0;
